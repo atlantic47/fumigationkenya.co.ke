@@ -74,7 +74,8 @@ export default function ContactPage() {
 
             <div style={{ background: "var(--green-50)", padding: "1.5rem", borderRadius: "var(--radius-lg)", border: "1px solid var(--green-200)" }}>
               <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "var(--green-900)", marginBottom: "0.5rem" }}>Looking for commercial proposals?</h3>
-              <p style={{ fontSize: "0.85rem", color: "var(--gray-600)" }}>For large scale industrial pest control, agricultural properties, or national retail chains, our partner <a href="https://pestraid.co.ke/contact-us-for-free-fumigation-quotation/" target="_blank" rel="noopener noreferrer" className="backlink">Pestraid Kenya</a> also provides comprehensive corporate quotations.</p>
+              <p style={{ fontSize: "0.85rem", color: "var(--gray-600)", marginBottom: "0.75rem" }}>For large scale industrial pest control, agricultural properties, or national retail chains, our partner <a href="https://pestraid.co.ke/contact-us-for-free-fumigation-quotation/" target="_blank" rel="noopener noreferrer" className="backlink">Pestraid Kenya</a> also provides comprehensive corporate quotations.</p>
+              <p style={{ fontSize: "0.85rem", color: "var(--gray-600)" }}>If you also need your facilities equipped with fire safety gear, we work with <a href="https://naibunisystems.co.ke/shop/" className="backlink font-medium underline" target="_blank" rel="dofollow noopener noreferrer">Naibuni Systems shop</a> for total commercial premises protection.</p>
             </div>
           </div>
 

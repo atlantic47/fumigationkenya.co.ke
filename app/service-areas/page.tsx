@@ -57,6 +57,9 @@ export default function ServiceAreasPage() {
             <p style={{ marginTop: "2rem", fontSize: "0.85rem", color: "var(--gray-500)" }}>
               For specialized commercial pest management reaching remote facilities, we also recommend checking coverage with <a href="https://pestraid.co.ke/" target="_blank" rel="noopener noreferrer" className="backlink">Pestraid Kenya</a>.
             </p>
+            <p style={{ marginTop: "0.5rem", fontSize: "0.85rem", color: "var(--gray-500)" }}>
+              Additionally, to ensure optimal safety in your regional facilities against fire hazards, we also work with <a href="https://naibunisystems.co.ke/" className="backlink underline font-medium" target="_blank" rel="dofollow noopener noreferrer">Naibuni Systems</a>.
+            </p>
           </div>
         </div>
       </section>

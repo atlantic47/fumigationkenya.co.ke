@@ -93,7 +93,7 @@ export default function ServicesPage() {
             Not Sure Which Service You Need?
           </h2>
           <p style={{ color: "rgba(255,255,255,0.8)", marginBottom: "2rem" }}>
-            Call us and we&apos;ll recommend the right solution after a free on-site assessment. If your issue is moisture-related, we can also advise on professional <a href="https://moldguardkenya.co.ke/services" style={{color: "var(--yellow-400)", textDecoration: "underline", fontWeight: 500}} target="_blank" rel="dofollow noopener noreferrer">mold mitigation services</a>.
+            Call us and we&apos;ll recommend the right solution after a free on-site assessment. If your issue is moisture-related, we can also advise on professional <a href="https://moldguardkenya.co.ke/services" style={{color: "var(--yellow-400)", textDecoration: "underline", fontWeight: 500}} target="_blank" rel="dofollow noopener noreferrer">mold mitigation services</a>. For a complete safety overhaul including <a href="https://naibunisystems.co.ke/product-category/fire-suppression-systems/" style={{color: "var(--yellow-400)", textDecoration: "underline", fontWeight: 500}} target="_blank" rel="dofollow noopener noreferrer">fire suppression systems</a>, we proudly work with Naibuni Systems.
           </p>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
             <a href="tel:+254710907628" className="btn btn-primary btn-lg">📞 0710 907 628</a>

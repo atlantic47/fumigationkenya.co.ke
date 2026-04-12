@@ -51,6 +51,12 @@ export default function BlogIndexPage() {
               </Link>
             ))}
           </div>
+
+          <div style={{ marginTop: "3rem", padding: "1.5rem", background: "white", borderRadius: "10px", textAlign: "center", boxShadow: "var(--shadow-sm)" }}>
+            <p style={{ color: "var(--gray-600)", fontSize: "0.9rem" }}>
+              Ensuring the safety of your home goes beyond pest control. It's critical to be prepared for fire emergencies as well. We work with <a href="https://naibunisystems.co.ke/" className="backlink underline font-medium" target="_blank" rel="dofollow noopener noreferrer">Naibuni Systems</a> to provide comprehensive fire safety equipment and consultation.
+            </p>
+          </div>
         </div>
       </section>
     </>

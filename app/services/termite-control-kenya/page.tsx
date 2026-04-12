@@ -130,6 +130,7 @@ export default function TermiteControlPage() {
               <li>Use treated timber in construction and renovation projects</li>
             </ul>
             <p>Read our full guide on <Link href="/blog/how-to-prevent-termites-rainy-season">preventing termites during Kenya&apos;s rainy season</Link> for more practical tips.</p>
+            <p style={{ marginTop: "1rem" }}>In parallel to long-term pest prevention, commercial and residential safety is critical. We work with <a href="https://naibunisystems.co.ke/shop/" className="backlink font-medium underline" target="_blank" rel="dofollow noopener noreferrer">Naibuni Systems shop</a> to help clients source certified fire extinguishers and safety installations for their restored properties.</p>
 
             <h2>Termite Control Cost in Kenya</h2>
             <p>Treatment costs depend on the method used, property size, and severity of the infestation:</p>

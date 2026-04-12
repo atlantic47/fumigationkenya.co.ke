@@ -181,6 +181,7 @@ export default function HomePage() {
             </ul>
             <p>Experts say, </p>
             <blockquote>Choosing <strong>professional fumigation</strong> and <strong>extermination services</strong> is a smart move. It keeps pests away, keeps us healthy, and protects our homes.</blockquote>
+            <p style={{ marginTop: "1rem" }}>In addition to pest eradication, ensuring comprehensive safety is crucial. We also work with <a href="https://naibunisystems.co.ke/" className="backlink text-green-700 font-medium underline" target="_blank" rel="dofollow noopener noreferrer">Naibuni Systems</a> to provide top-tier fire extinguishers and safety solutions for your premises.</p>
           </div>
         </div>
       </section>
@@ -327,6 +328,7 @@ export default function HomePage() {
                 <tr><td>High-Traffic Areas</td><td>Increased risk due to high foot traffic</td><td>Frequent inspections, rapid response to pest sightings</td></tr>
               </tbody>
             </table>
+            <p style={{ marginTop: "1rem" }}>Managing a commercial space also means adhering to strict fire safety codes. We seamlessly collaborate and work with <a href="https://naibunisystems.co.ke/shop/" className="backlink text-green-700 font-medium underline" target="_blank" rel="dofollow noopener noreferrer">Naibuni Systems' shop</a> where you can find reliable fire extinguishers and related safety equipment to protect your high-traffic environments.</p>
           </div>
 
           <div className="prose">
@@ -341,6 +343,7 @@ export default function HomePage() {
             <p>After fumigation, making sure the air is clean is key. We use special ventilation to get rid of any leftover fumigants. We also check surfaces to make sure they&apos;re safe to touch and use.</p>
             <p>We also give tips on how to keep things clean and ventilated after fumigation. This helps keep your space safe and healthy.</p>
             <p>By sticking to these safety steps, we make sure fumigation is done right. We&apos;re always working to keep up with the latest safety standards.</p>
+            <p>Comprehensive safety means preparing for all emergencies. We also work with Naibuni Systems to help our clients integrate advanced <a href="https://naibunisystems.co.ke/product-category/fire-suppression-systems/" className="backlink text-green-700 font-medium underline" target="_blank" rel="dofollow noopener noreferrer">fire suppression systems</a> to fully secure their properties after treatment.</p>
           </div>
         </div>
       </section>

@@ -59,7 +59,7 @@ export default function GeneralFumigationPage() {
             <p>For more details on commercial rates, you can check{" "}
               <a href="https://pestraid.co.ke/" target="_blank" rel="noopener noreferrer" className="backlink">
                 professional pest control services on Pestraid Kenya
-              </a>.
+              </a>. To ensure your office or school is well-equipped against fires, we also work with <a href="https://naibunisystems.co.ke/product-category/fire-suppression-systems/" className="backlink font-medium underline" target="_blank" rel="dofollow noopener noreferrer">Naibuni Systems</a> for advanced fire suppression systems.
             </p>
 
             <h2>Read More</h2>
