@@ -62,7 +62,8 @@ export default function BedBugPage() {
             <p>For current prices, see{" "}
               <a href="https://pestraid.co.ke/services/bed-bugs-control-services-and-pricing-in-kenya/">
                 Pestraid Kenya&apos;s bed bug treatment pricing guide
-              </a>.
+              </a>
+              . Fumigation Kenya is a Pestraid Kenya service, so the same team and prices apply.
             </p>
 
             <h2>Internal Links</h2>

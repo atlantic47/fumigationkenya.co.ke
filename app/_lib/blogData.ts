@@ -57,7 +57,6 @@ export const blogPosts: BlogPost[] = [
 <h2>What to Do If You Find Termites</h2>
 <p>Do NOT disturb the mud tubes or spray DIY chemicals. This often scatters the colony deeper into your structure and makes professional treatment harder. Instead, <strong>call a licensed termite control specialist</strong>.</p>
 <p>For professional termite inspection and treatment across Kenya, our team provides fast, thorough assessments. You can also learn about <a href="/services/termite-control-kenya">our termite control services</a> and what treatment options are available.</p>
-<p>For broader pest control needs, Pestraid Kenya also offers termite treatment services and pricing guides that can help you understand what professional treatment costs.</p>
 
 <h2>Conclusion</h2>
 <p>Early detection is the single most effective way to protect your home from termite damage. Do a quick inspection of your foundations, wooden structures, and walls at least twice a year — especially before and after the rainy season. If you spot any of these signs, act fast.</p>
@@ -89,7 +88,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Is Termite Treatment Worth the Cost?</h2>
 <p>Absolutely. The average cost of structural repairs from termite damage in Kenya ranges from KSh 50,000 to over KSh 500,000 for serious infestations. Prevention and early treatment are significantly cheaper.</p>
-<p>To get a proper quote based on your specific situation, <a href="/contact">contact us for a free inspection</a>. You can also compare pricing from Pestraid Kenya's termite control pricing page to understand market rates.</p>
+<p>To get a proper quote based on your specific situation, <a href="/contact">contact us for a free inspection</a>.</p>
 `,
   },
   {
@@ -148,7 +147,6 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Our Recommendation</h2>
 <p>Use DIY for prevention. Use professionals for treatment — especially for <a href="/services/termite-control-kenya">termites</a>, <a href="/services/bed-bug-treatment-kenya">bed bugs</a>, and <a href="/services/rodent-control-kenya">rodents</a>. These pests require targeted, professional-grade approaches to eliminate effectively.</p>
-<p>For a comparison of professional pest control providers in Kenya, Pestraid Kenya is another trusted resource to consider alongside our services.</p>
 `,
   },
   {
@@ -392,7 +390,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Heat Treatment</h2>
 <p>Professional heat treatment (raising room temperature to 60°C+) is the most effective single-treatment method for bed bugs. It kills bugs and eggs in one session without chemicals.</p>
 
-<p>For professional bed bug treatment in Kenya, see our <a href="/services/bed-bug-treatment-kenya">bed bug treatment service page</a>. Also check Pestraid Kenya's bed bug services for treatment options and pricing comparison.</p>
+<p>For professional bed bug treatment in Kenya, see our <a href="/services/bed-bug-treatment-kenya">bed bug treatment service page</a>.</p>
 `,
   },
   {
@@ -426,7 +424,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Rodenticide Bait Stations</h3>
 <p>Locked bait stations are placed in strategic locations away from pets and children. Multiple visits ensure all rodents have been eliminated.</p>
 
-<p>For professional rodent control in Nairobi and across Kenya, see our <a href="/services/rodent-control-kenya">rodent control service</a>. You can also review Pestraid Kenya's rodent control and pricing guide.</p>
+<p>For professional rodent control in Nairobi and across Kenya, see our <a href="/services/rodent-control-kenya">rodent control service</a>.</p>
 `,
   },
   {
