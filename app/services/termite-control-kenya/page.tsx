@@ -48,8 +48,8 @@ export default function TermiteControlPage() {
             {[
               { label: "Termite Species Handled", value: "2+" },
               { label: "Treatment Methods", value: "4" },
-              { label: "Years Experience", value: "10+" },
-              { label: "Guarantee Period", value: "Up to 10 Yrs" },
+              { label: "Inspection", value: "Free" },
+              { label: "Re-treatment in Cover Period", value: "Free" },
             ].map((f) => (
               <div key={f.label}>
                 <div style={{ fontFamily: "var(--font-heading)", fontWeight: 800, fontSize: "1.75rem", color: "var(--green-900)" }}>{f.value}</div>
@@ -137,10 +137,10 @@ export default function TermiteControlPage() {
             <table>
               <thead><tr><th>Method</th><th>Typical Cost Range</th><th>Best For</th></tr></thead>
               <tbody>
-                <tr><td>Soil Treatment</td><td>KSh 8,000–25,000</td><td>Subterranean termites, most properties</td></tr>
-                <tr><td>Baiting System</td><td>KSh 15,000–40,000/yr</td><td>Ongoing protection, eco-sensitive areas</td></tr>
-                <tr><td>Spot/Wood Treatment</td><td>KSh 3,000–10,000</td><td>Isolated drywood termite damage</td></tr>
-                <tr><td>Full Fumigation</td><td>KSh 30,000–80,000+</td><td>Severe or whole-building infestations</td></tr>
+                <tr><td>Existing homes</td><td>KSh 8,000–15,000 for most homes</td><td>Subterranean termites in and around the house</td></tr>
+                <tr><td>Larger homes, heavy infestations, commercial buildings</td><td>Quoted after a free inspection</td><td>You approve the price before work starts</td></tr>
+                <tr><td>New builds (pre-construction)</td><td>Quoted per site</td><td>Priced from the slab area and foundation length</td></tr>
+                <tr><td>Baiting, termite hills, timber treatment</td><td>Quoted after a free inspection</td><td>Depends on the site and the extent of activity</td></tr>
               </tbody>
             </table>
             <p>For a detailed breakdown, read <Link href="/blog/cost-of-termite-treatment-kenya">our guide to termite treatment costs in Kenya</Link>.</p>
@@ -152,8 +152,8 @@ export default function TermiteControlPage() {
               <li>Free, no-obligation property inspection before any treatment</li>
               <li>Written treatment plan and pricing before work begins</li>
               <li>Use of PCPB-registered termiticides only</li>
-              <li>Follow-up inspection 4–6 weeks after treatment</li>
-              <li>Guarantee period included with all soil treatments</li>
+              <li>A written report with what we found, the products used, prevention advice and your cover period</li>
+              <li>Free re-treatment if termites return within your cover period</li>
             </ul>
             <p>Current prices for termite treatment are listed on{" "}
               <a href="https://pestraid.co.ke/services/termites-control-services-and-pricing-in-kenya/">
@@ -167,7 +167,7 @@ export default function TermiteControlPage() {
             <p>Soil treatment takes 2–6 hours depending on property size. You can re-enter the property the same day once the soil has absorbed the chemical. Fumigation requires vacating for 2–3 days.</p>
 
             <h3>How do I know the termites are gone?</h3>
-            <p>We schedule a follow-up inspection 4–6 weeks after treatment. We also show you what to look for between visits. If you see new activity, we return at no additional cost within our guarantee period.</p>
+            <p>We show you what to look for after treatment, and your written report states your cover period. If termites return within it and the advice was followed, we re-treat free of charge.</p>
 
             <h3>Can I treat termites myself?</h3>
             <p>Over-the-counter products do not contain the professional-grade termiticides needed to eliminate a colony. They may temporarily disrupt visible workers but leave the queen and colony intact. Professional treatment is always more effective.</p>

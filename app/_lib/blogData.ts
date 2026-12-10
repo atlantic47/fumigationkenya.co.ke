@@ -76,16 +76,16 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Common Termite Treatment Methods and Their Costs</h2>
 <h3>Soil Treatment (Chemical Barrier)</h3>
-<p>The most common method for subterranean termites in Kenya. A chemical termiticide is applied to the soil around and beneath the foundation, creating an invisible barrier. Cost typically ranges from <strong>KSh 8,000 to KSh 25,000</strong> depending on property size.</p>
+<p>The most common method for subterranean termites in Kenya. A chemical termiticide is applied to the soil around and beneath the foundation, creating an invisible barrier. <strong>Most existing homes cost KSh 8,000 to 15,000.</strong> Larger homes, heavy infestations and commercial buildings get a free inspection first, and you approve the price before work starts. New builds are quoted per site from the slab area and foundation length.</p>
 
 <h3>Termite Baiting Systems</h3>
-<p>Bait stations are installed around the property. Termites carry bait back to the colony, eventually eliminating it. More expensive upfront (KSh 15,000–40,000) but highly effective and environmentally friendly.</p>
+<p>Bait stations are installed around the property. Termites carry bait back to the colony, eventually eliminating it. Baiting is quoted after a free inspection, because the number of stations depends on the site.</p>
 
 <h3>Spot Treatment (Wood Treatment)</h3>
-<p>For isolated infestations, targeted chemical application directly to affected wood costs KSh 3,000–10,000.</p>
+<p>For isolated infestations, a termiticide is applied directly to the affected wood. It is quoted after a free inspection.</p>
 
 <h3>Full Fumigation</h3>
-<p>Used for drywood termites or severe whole-structure infestations. Whole-property tenting and fumigation can cost KSh 30,000–80,000+.</p>
+<p>Used for drywood termites or severe whole-structure infestations. Whole-property treatment is quoted after a free inspection.</p>
 
 <h2>Is Termite Treatment Worth the Cost?</h2>
 <p>Absolutely. The average cost of structural repairs from termite damage in Kenya ranges from KSh 50,000 to over KSh 500,000 for serious infestations. Prevention and early treatment are significantly cheaper.</p>
@@ -142,7 +142,7 @@ export const blogPosts: BlogPost[] = [
 <thead><tr><th>Approach</th><th>Upfront Cost</th><th>Result</th><th>Long-Term Cost</th></tr></thead>
 <tbody>
 <tr><td>DIY Sprays</td><td>Low (KSh 300–1,500)</td><td>Temporary</td><td>High (repeated purchases + damage)</td></tr>
-<tr><td>Professional Treatment</td><td>Medium (KSh 5,000–25,000)</td><td>Comprehensive</td><td>Low (lasting results)</td></tr>
+<tr><td>Professional Treatment</td><td>Medium (KSh 4,500–30,000)</td><td>Comprehensive</td><td>Low (lasting results)</td></tr>
 </tbody>
 </table>
 
@@ -451,7 +451,7 @@ export const blogPosts: BlogPost[] = [
 <p>A professional company will provide a written inspection report, treatment plan, and service certificate. This is essential for businesses needing compliance documentation.</p>
 
 <h3>4. Do You Offer a Warranty or Follow-Up?</h3>
-<p>Reputable companies stand behind their treatments with follow-up visits and result guarantees.</p>
+<p>Reputable companies give you a written report with a cover period, and re-treat free if the pest returns within it.</p>
 
 <h3>5. How Long Have You Been Operating?</h3>
 <p>Experience matters — particularly for complex infestations like termites or commercial pest management.</p>

@@ -18,7 +18,7 @@ export default function AboutPage() {
             About Pestraid Kenya
           </h1>
           <p style={{ color: "rgba(255,255,255,0.85)", fontSize: "1.0625rem", maxWidth: 560, margin: "0 auto" }}>
-            Termite control specialists protecting Kenyan homes and businesses since 2014
+            Termite control and fumigation from Pestraid Kenya’s Nairobi team
           </p>
         </div>
       </section>
@@ -49,8 +49,8 @@ export default function AboutPage() {
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem" }}>
               {[
-                { icon: "🔬", label: "10+ Years", desc: "Of termite control experience in Kenya" },
-                { icon: "👥", label: "500+ Clients", desc: "Homes and businesses served across Kenya" },
+                { icon: "🔍", label: "Free Inspection", desc: "Larger homes, businesses and termite jobs are inspected before we quote" },
+                { icon: "📝", label: "Written Report", desc: "What we found, the products used, prevention advice and your cover period" },
                 { icon: "📋", label: "PCPB Licensed", desc: "Fully certified by Kenya's Pest Control Products Board" },
                 { icon: "🌿", label: "Eco-Friendly", desc: "Safe methods for families, pets, and the environment" },
               ].map((item) => (
@@ -77,7 +77,7 @@ export default function AboutPage() {
             {[
               { icon: "🔍", title: "Thorough Inspection First", desc: "We never apply treatment blindly. Every job starts with a detailed property inspection to understand the extent and type of infestation before recommending the right solution." },
               { icon: "🌿", title: "Eco-Friendly Approach", desc: "We implement Integrated Pest Management (IPM) — combining biological, mechanical, and carefully chosen chemical controls to minimize environmental impact." },
-              { icon: "🛡️", title: "Guaranteed Results", desc: "We stand behind our work. If pests return within our guarantee period, we come back at no additional cost. Our goal is lasting results, not repeat visits for profit." },
+              { icon: "🛡️", title: "Free Re-treatment", desc: "We stand behind our work. If the same pest returns within the cover period on your report, we come back at no additional cost. Our goal is lasting results, not repeat visits for profit." },
               { icon: "📝", title: "Transparent Pricing", desc: "You get a written quote before any treatment begins. No surprises, no hidden charges. We explain exactly what we're doing and why." },
               { icon: "👨‍🔬", title: "Certified Technicians", desc: "Every technician on our team is trained, certified, and operates under Kenya's Pest Control Products Board regulations. Your family's safety is never compromised." },
               { icon: "🔄", title: "Long-Term Prevention", desc: "Our service doesn't end when the treatment does. We provide guidance on sanitation, sealing, and maintenance practices to ensure long-term prevention." },

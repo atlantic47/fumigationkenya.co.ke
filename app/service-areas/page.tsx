@@ -18,7 +18,7 @@ export default function ServiceAreasPage() {
             Areas We Serve in Kenya
           </h1>
           <p style={{ color: "rgba(255,255,255,0.85)", fontSize: "1.0625rem", maxWidth: 560, margin: "0 auto" }}>
-            We bring professional, guaranteed pest control to homes and businesses across the country
+            Our Nairobi team travels to homes and businesses across the country
           </p>
         </div>
       </section>

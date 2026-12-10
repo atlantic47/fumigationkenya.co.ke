@@ -1,16 +1,9 @@
 export const services = [
-  { slug: "termite-control-kenya", title: "Termite Control", icon: "🐜", description: "Kenya's leading termite specialists. We eliminate subterranean and drywood termites using soil treatment, baiting systems, and targeted fumigation." },
+  { slug: "termite-control-kenya", title: "Termite Control", icon: "🐜", description: "Termite specialists from Pestraid Kenya. We eliminate subterranean and drywood termites using soil treatment, baiting systems, and targeted fumigation." },
   { slug: "bed-bug-treatment-kenya", title: "Bed Bug Treatment", icon: "🛏️", description: "Comprehensive bed bug elimination using heat treatment and targeted pesticides. We treat mattresses, furniture, and hidden harborage areas." },
   { slug: "cockroach-control-kenya", title: "Cockroach Control", icon: "🪳", description: "Effective cockroach elimination for homes and businesses. We target nesting sites and apply gel baits and residual sprays for lasting results." },
   { slug: "rodent-control-kenya", title: "Rodent Control", icon: "🐀", description: "Rodent proofing, trapping, and elimination for rats and mice. We seal entry points and set up monitoring stations for long-term control." },
   { slug: "general-fumigation-kenya", title: "General Fumigation", icon: "🌿", description: "Comprehensive fumigation services for homes, offices, and commercial spaces. We treat multiple pest types in a single professional service." },
-];
-
-export const stats = [
-  { value: "500+", label: "Clients Served", icon: "👥" },
-  { value: "98%", label: "Satisfaction Rate", icon: "⭐" },
-  { value: "10+", label: "Years Experience", icon: "🏆" },
-  { value: "47+", label: "Areas Covered", icon: "📍" },
 ];
 
 export const testimonials = [
@@ -42,7 +35,7 @@ export const whyChooseUs = [
   { icon: "🌿", title: "Eco-Friendly Methods", description: "We use modern, environmentally conscious pesticides that are safe for your family and pets while being highly effective against pests." },
   { icon: "📋", title: "Licensed & Certified", description: "Our technicians are fully trained, certified, and compliant with Kenya's Pest Control Products Board regulations." },
   { icon: "⚡", title: "Fast Response", description: "We respond quickly to pest emergencies. Same-day inspection available in Nairobi and surrounding areas." },
-  { icon: "🔄", title: "Follow-Up Guarantee", description: "We don't just treat and leave. Our programs include monitoring and follow-up visits to ensure lasting results." },
+  { icon: "🔄", title: "Free Re-treatment", description: "Your written report states your cover period. If the same pest returns within it, we re-treat free of charge." },
   { icon: "💬", title: "Free Inspection", description: "We offer free property inspections to assess the extent of your infestation before recommending any treatment plan." },
 ];
 
@@ -50,5 +43,5 @@ export const trustBadges = [
   { icon: "✅", label: "Licensed & Certified" },
   { icon: "🌿", label: "Eco-Friendly Products" },
   { icon: "📞", label: "24/7 Support" },
-  { icon: "🛡️", label: "Results Guaranteed" },
+  { icon: "🛡️", label: "Free Re-treatment in Cover Period" },
 ];

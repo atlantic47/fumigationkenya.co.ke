@@ -38,7 +38,7 @@ export default function CockroachPage() {
             <p>Supermarket insect sprays are repellents. They kill the few cockroaches you see, but force the survivors deeper into walls and appliances. Because a single female German cockroach can produce 300+ offspring in her lifetime, missing the nest means the problem never goes away.</p>
             
             <h2>Our Professional Approach</h2>
-            <p>We use a combination method that guarantees elimination without disrupting your kitchen or business operations:</p>
+            <p>We use a combination method that clears the infestation without disrupting your kitchen or business operations:</p>
             <ul>
               <li><strong>Gel Baits:</strong> Placed strategically in cracks and crevices. Cockroaches eat the bait, return to the nest, and pass the poison to the rest of the colony.</li>
               <li><strong>Insect Growth Regulators (IGR):</strong> We apply chemical treatments that disrupt the cockroach life cycle, preventing nymphs from becoming breeding adults.</li>

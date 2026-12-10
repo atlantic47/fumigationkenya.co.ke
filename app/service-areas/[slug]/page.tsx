@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: `Pest Control Services in ${area.name} | Termite & Fumigation Specialists`,
-    description: `Leading pest control and fumigation services in ${area.name}. Expert termite control, bed bug treatment, and rodent elimination. Free inspections.`,
+    description: `Pest control and fumigation in ${area.name} by Pestraid Kenya’s Nairobi team. Expert termite control, bed bug treatment, and rodent elimination. Free inspections.`,
     alternates: { canonical: `https://fumigationkenya.co.ke/service-areas/${area.slug}` },
     // One shared template per city: kept for visitors, not offered to Google.
     robots: { index: false, follow: true },
@@ -39,15 +39,15 @@ export default async function LocationPage({ params }: Props) {
       <section className="hero-bg" style={{ padding: "4.5rem 0 3.5rem" }}>
         <div className="container">
           <div style={{ maxWidth: 700 }}>
-            <span className="badge badge-yellow" style={{ marginBottom: "1.25rem" }}>Local Experts</span>
+            <span className="badge badge-yellow" style={{ marginBottom: "1.25rem" }}>We Travel to You</span>
             <h1 style={{ fontFamily: "var(--font-heading)", fontSize: "clamp(2rem,5vw,3rem)", fontWeight: 800, color: "white", lineHeight: 1.15, marginBottom: "1.25rem" }}>
               Professional Pest Control in {area.name}
             </h1>
             <p style={{ color: "rgba(255,255,255,0.88)", fontSize: "1.0625rem", lineHeight: 1.75, marginBottom: "2rem" }}>
-              Pestraid Kenya provides rapid, reliable pest management services throughout {area.name} and surrounding areas. Protecting local homes and businesses with guaranteed results.
+              Pestraid Kenya’s Nairobi team travels to {area.name} and surrounding areas for termite control, fumigation and pest management, with free re-treatment if the pest returns within your cover period.
             </p>
             <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
-              <a href="tel:+254710907628" className="btn btn-primary btn-lg">📞 Contact {area.name} Team</a>
+              <a href="tel:+254710907628" className="btn btn-primary btn-lg">📞 Call 0710 907 628</a>
               <Link href="/contact" className="btn btn-secondary btn-lg">Book Free Inspection</Link>
             </div>
           </div>
@@ -58,7 +58,7 @@ export default async function LocationPage({ params }: Props) {
         <div className="container" style={{ display: "grid", gridTemplateColumns: "1fr 340px", gap: "3rem" }}>
           <div className="prose">
             <h2>Pest Challenges in {area.name}</h2>
-            <p>{area.name} faces unique pest challenges driven by its climate, urbanization, and housing types. Our local technicians are deeply familiar with the specific pests that affect this region, ensuring highly targeted and effective treatments.</p>
+            <p>{area.name} faces unique pest challenges driven by its climate, urbanization, and housing types. Our Nairobi-based technicians inspect first, so the treatment fits the pests and buildings they find here.</p>
             
             <h2>Our Primary Services in {area.name}</h2>
             
@@ -66,7 +66,7 @@ export default async function LocationPage({ params }: Props) {
             <p>Subterranean termites cause massive property damage annually. We offer complete termite control including localized treatments, soil barriers, and baiting systems tailored to {area.name} properties. <Link href="/services/termite-control-kenya">Read more about our termite services</Link>.</p>
             
             <h3>2. Bed Bug Treatment</h3>
-            <p>A common issue in urban residential areas and hospitality businesses. Our intensive treatment guarantees elimination of all life stages (eggs, nymphs, adults). <Link href="/services/bed-bug-treatment-kenya">Learn about our bed bug process</Link>.</p>
+            <p>A common issue in urban residential areas and hospitality businesses. Our treatment targets all life stages (eggs, nymphs, adults), with a follow-up visit where needed. <Link href="/services/bed-bug-treatment-kenya">Learn about our bed bug process</Link>.</p>
 
             <h3>3. Cockroach Control</h3>
             <p>For homes, apartments, and commercial kitchens across {area.name}, we deploy advanced gel baits and IGRs (Insect Growth Regulators) to wipe out persistent cockroach populations.</p>

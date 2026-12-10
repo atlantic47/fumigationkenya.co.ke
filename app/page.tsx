@@ -77,7 +77,7 @@ export default function HomePage() {
             <p>Many pests trouble Kenyan homes, like cockroaches, bed bugs, and termites.</p>
             <p><strong>Common household pest issues in Kenya that require intervention include:</strong></p>
             <ul>
-              <li>Health-threatening infestations that need guaranteed cockroach control services.</li>
+              <li>Health-threatening infestations that need professional cockroach control.</li>
               <li>Persistent nighttime biters requiring comprehensive bed bug control services.</li>
               <li>Wood-destroying insects requiring intervention from dedicated termite control specialists.</li>
               <li>Destructive invaders needing effective rat and rodent control services.</li>
@@ -265,7 +265,7 @@ export default function HomePage() {
             <p>Knowing which pests are common in each area is key. We&apos;ll talk about how to get rid of cockroaches and bed bugs. We&apos;ll also share tips on managing termite damage to keep your place safe.</p>
 
             <h3>Eradicating Cockroaches and Bed Bugs Effectively</h3>
-            <p>Cockroaches and bed bugs are big problems in Kenya. Attempting to manage an infestation without guaranteed cockroach control services often prolongs the issue, as cockroaches rapidly spread diseases and trigger allergies. Similarly, ignoring the signs of nighttime biters necessitates expert bed bug eradication to restore your comfort and sleep quality.</p>
+            <p>Cockroaches and bed bugs are big problems in Kenya. Trying to manage an infestation without professional cockroach control often prolongs the issue, as cockroaches rapidly spread diseases and trigger allergies. Similarly, ignoring the signs of nighttime biters necessitates expert bed bug eradication to restore your comfort and sleep quality.</p>
             <p>To get rid of them, you should:</p>
             <ul>
               <li>Keep your place clean to cut down on their food and shelter.</li>
