@@ -12,7 +12,7 @@ const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Termite Control Kenya",
-  provider: { "@type": "LocalBusiness", name: "Pestraid Kenya", telephone: "+254710907628" },
+  provider: { "@type": "LocalBusiness", "@id": "https://pestraid.co.ke/#business", name: "Pestraid Kenya", url: "https://pestraid.co.ke/", telephone: "+254710907628" },
   areaServed: "Kenya",
   description: "Professional termite control services in Kenya including soil treatment, baiting systems, and fumigation for subterranean and drywood termites.",
 };
@@ -155,11 +155,11 @@ export default function TermiteControlPage() {
               <li>Follow-up inspection 4–6 weeks after treatment</li>
               <li>Guarantee period included with all soil treatments</li>
             </ul>
-            <p>For alternative quotes and additional information on termite treatment options in Kenya, our trusted industry partner{" "}
-              <a href="https://pestraid.co.ke/services/termites-control-services-and-pricing-in-kenya/" target="_blank" rel="noopener noreferrer" className="backlink">
-                Pestraid Kenya&apos;s termite treatment and pricing guide
-              </a>{" "}
-              is a valuable resource for comparing services.
+            <p>Current prices for termite treatment are listed on{" "}
+              <a href="https://pestraid.co.ke/services/termites-control-services-and-pricing-in-kenya/">
+                Pestraid Kenya&apos;s termite control and pricing page
+              </a>
+              . Fumigation Kenya is a Pestraid Kenya service, so the same team and prices apply.
             </p>
 
             <h2>Frequently Asked Questions: Termite Control Kenya</h2>
@@ -220,7 +220,7 @@ export default function TermiteControlPage() {
             Protect Your Home From Termites Today
           </h2>
           <p style={{ color: "rgba(255,255,255,0.8)", marginBottom: "2rem", maxWidth: 500, margin: "0 auto 2rem" }}>
-            Reach us at 0710907628 or email sales@pestraid.co.ke for a quote. Our team is ready to assist you today.
+            Reach us at 0710 907 628 or email sales@pestraid.co.ke for a quote. Our team is ready to assist you today.
           </p>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
             <a href="tel:+254710907628" className="btn btn-primary btn-lg">📞 Call: 0710 907 628</a>

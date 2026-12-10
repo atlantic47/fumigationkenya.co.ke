@@ -29,8 +29,8 @@ export default function Footer() {
               <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", marginBottom: "1.25rem" }}>
                 <div style={{ width: 42, height: 42, borderRadius: "50%", background: "var(--yellow-400)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.1rem", fontWeight: 800, color: "var(--green-900)", flexShrink: 0 }}>PK</div>
                 <div>
-                  <div style={{ color: "white", fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: "1rem" }}>Pestraid Kenya</div>
-                  <div style={{ color: "var(--yellow-300)", fontSize: "0.65rem", letterSpacing: "0.05em" }}>PEST CONTROL SPECIALISTS</div>
+                  <div style={{ color: "white", fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: "1rem" }}>Fumigation Kenya</div>
+                  <div style={{ color: "var(--yellow-300)", fontSize: "0.65rem", letterSpacing: "0.05em" }}>A PESTRAID KENYA SERVICE</div>
                 </div>
               </div>
               <p style={{ fontSize: "0.875rem", lineHeight: 1.7, color: "var(--green-200)", marginBottom: "1.25rem" }}>
@@ -39,7 +39,9 @@ export default function Footer() {
               <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
                 <a href="tel:+254710907628" style={{ color: "var(--yellow-300)", fontWeight: 600, fontSize: "0.9rem" }}>📞 0710 907 628</a>
                 <a href="mailto:sales@pestraid.co.ke" style={{ color: "var(--green-200)", fontSize: "0.875rem" }}>✉ sales@pestraid.co.ke</a>
-                <div style={{ color: "var(--green-200)", fontSize: "0.875rem" }}>📍 Argwings Kodhek Road, Rose Ave, Nairobi</div>
+                <div style={{ color: "var(--green-200)", fontSize: "0.875rem" }}>📍 Argwings Kodhek Road, Rose Avenue, Nairobi</div>
+                <div style={{ color: "var(--green-200)", fontSize: "0.875rem" }}>🕒 Open 24 hours, 7 days</div>
+                <a href="https://share.google/1MTOyrmW2zB3KfZWp" target="_blank" rel="noopener" style={{ color: "var(--green-200)", fontSize: "0.875rem", textDecoration: "underline" }}>Pestraid Kenya on Google</a>
               </div>
             </div>
 
@@ -95,8 +97,11 @@ export default function Footer() {
                 ))}
               </ul>
               <div style={{ marginTop: "1.5rem", padding: "1rem", background: "rgba(255,255,255,0.05)", borderRadius: "var(--radius)", border: "1px solid rgba(255,255,255,0.08)" }}>
-                <p style={{ fontSize: "0.8rem", color: "var(--green-300)", marginBottom: "0.5rem" }}>Pest control partner network:</p>
-                <a href="https://pestraid.co.ke/" target="_blank" rel="noopener noreferrer" style={{ color: "var(--yellow-300)", fontSize: "0.85rem", fontWeight: 600 }}>Pestraid Kenya →</a>
+                <p style={{ fontSize: "0.8rem", color: "var(--green-300)", marginBottom: "0.5rem" }}>Fumigation Kenya is a service of</p>
+                <a href="https://pestraid.co.ke/" aria-label="Pestraid Kenya">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/pestraid-logo-white.webp" alt="Pestraid Kenya" width={130} height={26} loading="lazy" />
+                </a>
               </div>
             </div>
           </div>
@@ -107,7 +112,7 @@ export default function Footer() {
       <div style={{ background: "var(--black)", padding: "1rem 0" }}>
         <div className="container" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
           <p style={{ color: "var(--gray-500)", fontSize: "0.8rem", margin: 0 }}>
-            © 2025 Pestraid Kenya. All rights reserved. | Professional Pest Control in Kenya
+            © {new Date().getFullYear()} Fumigation Kenya, a Pestraid Kenya service. All rights reserved.
           </p>
           <p style={{ color: "var(--gray-600)", fontSize: "0.78rem", margin: 0 }}>
             Licensed Pest Control Provider · Kenya Pest Control Products Board Compliant

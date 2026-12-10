@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "About Us | Pestraid Kenya — Termite Specialists in Kenya",
-  description: "Pestraid Kenya is Kenya's leading termite control and pest management company. Learn about our mission, expertise, and commitment to eco-friendly pest solutions.",
+  title: "About Us | A Pestraid Kenya Service",
+  description: "Fumigation Kenya is the fumigation and pest control website of Pestraid Kenya. Learn about our mission, expertise and commitment to eco-friendly pest solutions.",
   alternates: { canonical: "https://fumigationkenya.co.ke/about" },
 };
 
@@ -38,11 +38,9 @@ export default function AboutPage() {
                 Our team was founded with a single purpose: to give Kenyan property owners access to the same quality of termite control that is available in developed markets — at fair, transparent pricing.
               </p>
               <p style={{ color: "var(--gray-600)", lineHeight: 1.8, marginBottom: "2rem" }}>
-                We work within a broader network of pest control professionals across Kenya. Our trusted partner,{" "}
-                <a href="https://pestraid.co.ke/" target="_blank" rel="noopener noreferrer" className="backlink">
-                  Pestraid Kenya — professional pest control services across Kenya
-                </a>
-                , shares our commitment to quality and safety standards.
+                Fumigation Kenya is the fumigation and pest control website of{" "}
+                <a href="https://pestraid.co.ke/">Pestraid Kenya</a>
+                . It is not a separate company: every job booked here is carried out by Pestraid Kenya&apos;s technicians from its office on Argwings Kodhek Road, Rose Avenue, Nairobi.
               </p>
               <div style={{ display: "flex", gap: "1rem" }}>
                 <Link href="/services/termite-control-kenya" className="btn btn-green">Our Termite Services</Link>
@@ -115,7 +113,7 @@ export default function AboutPage() {
         <div className="container" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "2rem", flexWrap: "wrap" }}>
           <div>
             <h2 style={{ fontFamily: "var(--font-heading)", fontSize: "1.75rem", fontWeight: 800, color: "white", marginBottom: "0.5rem" }}>Need Termite or Pest Control Services?</h2>
-            <p style={{ color: "rgba(255,255,255,0.8)" }}>Reach us at 0710907628 for immediate support or email sales@pestraid.co.ke for a quote.</p>
+            <p style={{ color: "rgba(255,255,255,0.8)" }}>Reach us at 0710 907 628 for immediate support or email sales@pestraid.co.ke for a quote.</p>
           </div>
           <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
             <a href="tel:+254710907628" className="btn btn-primary btn-lg">📞 Call Now</a>

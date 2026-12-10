@@ -1,43 +1,31 @@
 import { MetadataRoute } from "next";
-import { services, serviceAreas } from "./_lib/data";
-import { getBlogSlugs } from "./_lib/blogData";
+import { services } from "./_lib/data";
+import { blogPosts } from "./_lib/blogData";
 
+const baseUrl = "https://fumigationkenya.co.ke";
+
+/** Date the pages last changed in substance. Update it when content changes. */
+const PAGES_UPDATED = new Date("2026-12-10");
+
+/*
+ * City pages (/service-areas/[slug]) are left out on purpose: they share one
+ * template and are marked noindex until each has genuinely local content.
+ */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://fumigationkenya.co.ke";
-
-  // Core pages
-  const coreRoutes = ["", "/about", "/services", "/service-areas", "/contact", "/blog"].map((route) => ({
+  const pages = ["", "/about", "/services", "/service-areas", "/contact", "/blog"].map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(),
-    changeFrequency: "weekly" as const,
-    priority: route === "" ? 1 : 0.9,
+    lastModified: PAGES_UPDATED,
   }));
 
-  // Services
   const serviceRoutes = services.map((service) => ({
     url: `${baseUrl}/services/${service.slug}`,
-    lastModified: new Date(),
-    changeFrequency: "monthly" as const,
-    priority: service.slug === "termite-control-kenya" ? 0.95 : 0.8,
+    lastModified: PAGES_UPDATED,
   }));
 
-  // Service Areas
-  const areaRoutes = serviceAreas
-    .filter((area) => area.slug)
-    .map((area) => ({
-      url: `${baseUrl}/service-areas/${area.slug}`,
-      lastModified: new Date(),
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    }));
-
-  // Blog posts
-  const blogRoutes = getBlogSlugs().map((slug) => ({
-    url: `${baseUrl}/blog/${slug}`,
-    lastModified: new Date(),
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
+  const blogRoutes = blogPosts.map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: new Date(post.date),
   }));
 
-  return [...coreRoutes, ...serviceRoutes, ...areaRoutes, ...blogRoutes];
+  return [...pages, ...serviceRoutes, ...blogRoutes];
 }

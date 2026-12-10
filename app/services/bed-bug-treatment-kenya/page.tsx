@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Bed Bug Treatment Kenya | Professional Elimination — Pestraid Kenya",
+  title: "Bed Bug Treatment Kenya | Professional Elimination",
   description: "Professional bed bug treatment in Kenya. We eliminate bed bugs from mattresses, furniture, and walls using heat treatment and targeted pesticides. Call 0710 907 628.",
   alternates: { canonical: "https://fumigationkenya.co.ke/services/bed-bug-treatment-kenya" },
 };
@@ -59,8 +59,8 @@ export default function BedBugPage() {
             <h2>After Treatment: What to Do</h2>
             <p>Launder all bedding, clothes, and soft furnishings at 60°C minimum and dry on high heat. Do not bring second-hand furniture or mattresses indoors without inspection. Vacuum regularly and seal the vacuum bag after each use.</p>
 
-            <p>For comparison and additional resources on bed bug control options in Kenya, see{" "}
-              <a href="https://pestraid.co.ke/services/bed-bugs-control-services-and-pricing-in-kenya/" target="_blank" rel="noopener noreferrer" className="backlink">
+            <p>For current prices, see{" "}
+              <a href="https://pestraid.co.ke/services/bed-bugs-control-services-and-pricing-in-kenya/">
                 Pestraid Kenya&apos;s bed bug treatment pricing guide
               </a>.
             </p>

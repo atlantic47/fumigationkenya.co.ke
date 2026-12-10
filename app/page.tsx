@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Pestraid Kenya | Fumigation and Extermination Services in Kenya",
+  title: { absolute: "Fumigation Kenya | Fumigation & Extermination Services by Pestraid Kenya" },
   description: "Living in a tropical climate often brings unwanted pests into our living spaces. We know how important a clean environment is for your health.",
   alternates: { canonical: "https://fumigationkenya.co.ke" },
 };
@@ -30,7 +30,7 @@ export default function HomePage() {
               </p>
               <div style={{ background: "rgba(255,255,255,0.1)", padding: "1.5rem", borderRadius: "var(--radius-lg)", border: "1px solid rgba(255,255,255,0.2)", marginBottom: "2rem" }}>
                 <p style={{ color: "white", fontSize: "0.95rem", lineHeight: 1.6, marginBottom: "1rem" }}>
-                  If you need help, call us at 0710907628 or email sales@pestraid.co.ke for a quote. Investing in professional <strong>extermination services</strong> is the best way to ensure lasting results. Our technicians are ready to assist you today.
+                  If you need help, call us at 0710 907 628 or email sales@pestraid.co.ke for a quote. Investing in professional <strong>extermination services</strong> is the best way to ensure lasting results. Our technicians are ready to assist you today.
                 </p>
                 <div style={{ display: "flex", gap: "1rem" }}>
                   <a href="tel:+254710907628" className="btn btn-primary" style={{ flex: 1, textAlign: "center" }}>📞 0710 907 628</a>
@@ -53,9 +53,9 @@ export default function HomePage() {
               <div style={{ background: "white", borderRadius: "var(--radius-xl)", padding: "2rem", boxShadow: "var(--shadow-lg)" }}>
                 <h3 style={{ fontSize: "1.25rem", fontWeight: 800, color: "var(--green-900)", marginBottom: "1rem" }}>Key Takeaways</h3>
                 <ul className="grid-list">
-                  <li>Access <a href="https://pestraid.co.ke/" className="backlink text-green-700 font-medium underline" target="_blank" rel="noopener noreferrer">expert pest control services in Nairobi</a> and across the country.</li>
-                  <li>Reach us at 0710907628 for immediate support.</li>
-                  <li>Protect your property with specialized <a href="https://pestraid.co.ke/services/mosquitoes-and-sandflies-control-services-and-pricing-in-kenya/" className="backlink text-green-700 font-medium underline" target="_blank" rel="noopener noreferrer">mosquito and sandfly control programs</a>.</li>
+                  <li>Access expert pest control services in Nairobi and across the country.</li>
+                  <li>Reach us at 0710 907 628 for immediate support.</li>
+                  <li>Protect your property with specialized mosquito and sandfly control programs.</li>
                   <li>Benefit from eco-friendly treatment methods.</li>
                   <li>Email sales@pestraid.co.ke for detailed service quotes.</li>
                   <li>Ensure <strong>long-term prevention</strong> for homes and offices.</li>
@@ -77,13 +77,13 @@ export default function HomePage() {
             <p>Many pests trouble Kenyan homes, like cockroaches, bed bugs, and termites.</p>
             <p><strong>Common household pest issues in Kenya that require intervention include:</strong></p>
             <ul>
-              <li>Health-threatening infestations that need <a href="https://pestraid.co.ke/services/cockroaches-control-services-and-pricing-in-kenya/" className="backlink text-green-700 underline font-medium" target="_blank" rel="noopener noreferrer">guaranteed cockroach control services</a>.</li>
-              <li>Persistent nighttime biters requiring <a href="https://pestraid.co.ke/services/bed-bugs-control-services-and-pricing-in-kenya/" className="backlink text-green-700 underline font-medium" target="_blank" rel="noopener noreferrer">comprehensive bed bug control services</a>.</li>
-              <li>Wood-destroying insects requiring intervention from <a href="https://www.termitescontrolservices.co.ke/" className="backlink text-green-700 underline font-medium" target="_blank" rel="noopener noreferrer">dedicated termite control specialists</a>.</li>
-              <li>Destructive invaders needing <a href="https://pestraid.co.ke/services/rat-and-rodents-control-service-and-pricing-in-kenya/" className="backlink text-green-700 underline font-medium" target="_blank" rel="noopener noreferrer">effective rat and rodent control services</a>.</li>
-              <li>Venomous or nuisance arachnids that demand <a href="https://pestraid.co.ke/services/spider-control-services-and-pricing-in-kenya/" className="backlink text-green-700 underline font-medium" target="_blank" rel="noopener noreferrer">targeted spider control solutions</a>.</li>
-              <li>Unsanitary flying pests managed through our <a href="https://pestraid.co.ke/services/houseflies-control-services-and-pricing-in-kenya/" className="backlink text-green-700 underline font-medium" target="_blank" rel="noopener noreferrer">housefly control and sanitation services</a>.</li>
-              <li>Dangerous reptiles needing <a href="https://pestraid.co.ke/services/snake-control-services-and-pricing-in-kenya/" className="backlink text-green-700 underline font-medium" target="_blank" rel="noopener noreferrer">professional snake control and removal</a>, alongside parasitic insects eliminated by <a href="https://pestraid.co.ke/services/fleas-control-services-and-pricing-in-kenya/" className="backlink text-green-700 underline font-medium" target="_blank" rel="noopener noreferrer">trusted flea control interventions</a>.</li>
+              <li>Health-threatening infestations that need guaranteed cockroach control services.</li>
+              <li>Persistent nighttime biters requiring comprehensive bed bug control services.</li>
+              <li>Wood-destroying insects requiring intervention from dedicated termite control specialists.</li>
+              <li>Destructive invaders needing effective rat and rodent control services.</li>
+              <li>Venomous or nuisance arachnids that demand targeted spider control solutions.</li>
+              <li>Unsanitary flying pests managed through our housefly control and sanitation services.</li>
+              <li>Dangerous reptiles needing professional snake control and removal, alongside parasitic insects eliminated by trusted flea control interventions.</li>
             </ul>
             <p>Cockroaches spread diseases and cause allergies. Bed bugs are annoying with their bites. Termites quietly harm homes&apos; structures.</p>
             
@@ -155,7 +155,7 @@ export default function HomePage() {
           <div className="prose">
             <h2>Selecting the Right Fumigation and Extermination Services in Kenya</h2>
             <p>Kenya has many pests, so picking the right fumigation and <strong>extermination services</strong> is key. The success of pest control depends on the service provider&apos;s skills and trustworthiness.</p>
-            <p>Choosing the right service involves looking at several important factors. This makes sure the service fits our needs and solves pest problems for good. For high-quality, specialized eradication, consider partnering with the <a href="https://www.exterminate.co.ke/" className="backlink text-green-700 font-medium underline" target="_blank" rel="noopener noreferrer">professional pest exterminators at Exterminate Kenya</a>.</p>
+            <p>Choosing the right service involves looking at several important factors. This makes sure the service fits our needs and solves pest problems for good.</p>
 
             <h3>Evaluating Experience and Certification Standards</h3>
             <p>When looking at fumigation and <strong>extermination services</strong> in Kenya, experience and certifications matter a lot. A service with lots of experience can tackle many pest control issues.</p>
@@ -265,7 +265,7 @@ export default function HomePage() {
             <p>Knowing which pests are common in each area is key. We&apos;ll talk about how to get rid of cockroaches and bed bugs. We&apos;ll also share tips on managing termite damage to keep your place safe.</p>
 
             <h3>Eradicating Cockroaches and Bed Bugs Effectively</h3>
-            <p>Cockroaches and bed bugs are big problems in Kenya. Attempting to manage an infestation without <a href="https://pestraid.co.ke/services/cockroaches-control-services-and-pricing-in-kenya/" className="backlink text-green-700 font-medium underline" target="_blank" rel="noopener noreferrer">guaranteed cockroach control services</a> often prolongs the issue, as cockroaches rapidly spread diseases and trigger allergies. Similarly, ignoring the signs of nighttime biters necessitates <a href="https://pestraid.co.ke/services/bed-bugs-control-services-and-pricing-in-kenya/" className="backlink text-green-700 font-medium underline" target="_blank" rel="noopener noreferrer">expert bed bug eradication</a> to restore your comfort and sleep quality.</p>
+            <p>Cockroaches and bed bugs are big problems in Kenya. Attempting to manage an infestation without guaranteed cockroach control services often prolongs the issue, as cockroaches rapidly spread diseases and trigger allergies. Similarly, ignoring the signs of nighttime biters necessitates expert bed bug eradication to restore your comfort and sleep quality.</p>
             <p>To get rid of them, you should:</p>
             <ul>
               <li>Keep your place clean to cut down on their food and shelter.</li>
@@ -275,7 +275,7 @@ export default function HomePage() {
             <p>If the problem is really bad, you might need a pro. Our team has the tools and skills to get rid of them for good.</p>
 
             <h3>Managing Termite Colonies to Protect Structural Integrity</h3>
-            <p>Termites are a big danger to buildings in Kenya. <em>Finding termite activity early</em> is the best way to avoid big damage. If you notice signs of an infestation, it is highly recommended to reach out to <a href="https://www.termitescontrolservices.co.ke/" className="backlink text-green-700 font-medium underline" target="_blank" rel="noopener noreferrer">Termites Control Services Kenya</a> for a thorough assessment.</p>
+            <p>Termites are a big danger to buildings in Kenya. <em>Finding termite activity early</em> is the best way to avoid big damage. If you notice signs of an infestation, call us on 0710 907 628 for a thorough assessment.</p>
             <table className="styled-table">
               <thead><tr><th>Termite Type</th><th>Characteristics</th><th>Management Strategies</th></tr></thead>
               <tbody>
@@ -283,7 +283,7 @@ export default function HomePage() {
                 <tr><td>Drywood Termites</td><td>Live in wood, do not require soil contact</td><td>Fumigation, localized treatments</td></tr>
               </tbody>
             </table>
-            <p>We use different methods, like soil treatment and baiting, to fight termites. Regular checks help catch problems early, which is why property owners increasingly rely on our <a href="https://pestraid.co.ke/services/termites-control-services-and-pricing-in-kenya/" className="backlink text-green-700 font-medium underline" target="_blank" rel="noopener noreferrer">specialized termite control treatments and pricing</a> for long-term protection.</p>
+            <p>We use different methods, like soil treatment and baiting, to fight termites. Regular checks help catch problems early, which is why property owners increasingly rely on our specialized termite control treatments and pricing for long-term protection.</p>
 
             <Image
               src="https://storage.googleapis.com/48877118-7272-4a4d-b302-0465d8aa4548/7c0a2c4a-a634-4054-b24b-e945f97660ec/2ef1d48b-f310-4896-8242-52ae34f090dc.jpg"
@@ -353,7 +353,7 @@ export default function HomePage() {
         <div className="container" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem" }}>
           <div className="prose">
             <h2>Maintaining a Pest-Free Environment Post-Treatment</h2>
-            <p>Keeping your place pest-free is not just about one-time fumigation. It takes ongoing effort and dedication. After securing <a href="https://pestraid.co.ke/" className="backlink text-green-700 font-medium underline" target="_blank" rel="noopener noreferrer">comprehensive pest management solutions from Pestraid</a>, it&apos;s key to keep up practices that stop pests from coming back, and address any dampness that might invite pests or require a <a href="https://moldguardkenya.co.ke/" className="backlink text-green-700 font-medium underline" target="_blank" rel="dofollow noopener noreferrer">mold remediation expert</a>. This protects your health and property.</p>
+            <p>Keeping your place pest-free is not just about one-time fumigation. It takes ongoing effort and dedication. After securing comprehensive pest management solutions from Pestraid, it&apos;s key to keep up practices that stop pests from coming back, and address any dampness that might invite pests or require a <a href="https://moldguardkenya.co.ke/" className="backlink text-green-700 font-medium underline" target="_blank" rel="dofollow noopener noreferrer">mold remediation expert</a>. This protects your health and property.</p>
 
             <h3>Sanitation Practices That Deter Future Pests</h3>
             <p>Good sanitation is key to stopping pests. <strong>Regular cleaning and decluttering</strong> help a lot. Here are some important sanitation tips:</p>
@@ -463,7 +463,7 @@ export default function HomePage() {
             <h2 style={{ marginTop: "3rem" }}>Conclusion</h2>
             <p>Keeping your space pest-free is key in Kenya. Knowing about pests and using expert pest control helps a lot. This way, you can keep your home or business safe from pests.</p>
             <p>At Pestraid, we focus on your needs with our pest control services. Our team works hard to give you top-notch fumigation and extermination. We aim to make your space safe and healthy for everyone.</p>
-            <p>Ready to see how our services can help? Call us at 0710907628 or email sales@pestraid.co.ke to book a time. We&apos;re excited to help you get rid of pests and keep your space clean.</p>
+            <p>Ready to see how our services can help? Call us at 0710 907 628 or email sales@pestraid.co.ke to book a time. We&apos;re excited to help you get rid of pests and keep your space clean.</p>
           </div>
 
           <div>
@@ -472,8 +472,8 @@ export default function HomePage() {
               <p>Need help with pest control? Our team is ready to assist you. We know how urgent pest problems can be. So, we offer quick and effective solutions.</p>
               <p>To reach us, you have a few options:</p>
 
-              <h3>How to Reach Us at 0710907628</h3>
-              <p>Our phone lines are open for you. Call us at <strong>0710907628</strong> to talk to our team. We&apos;re ready to help with your pest control needs. You can also visit our office at <strong>Argwings Kodhek Road, Rose Ave, Nairobi</strong>.</p>
+              <h3>How to Reach Us at 0710 907 628</h3>
+              <p>Our phone lines are open for you. Call us at <strong>0710 907 628</strong> to talk to our team. We&apos;re ready to help with your pest control needs. You can also visit our office at <strong>Argwings Kodhek Road, Rose Avenue, Nairobi</strong>.</p>
 
               <h3>Sending Inquiries to sales@pestraid.co.ke</h3>
               <p>Or, you can email us at <strong>sales@pestraid.co.ke</strong>. We aim to reply quickly and help you solve your pest problems.</p>
@@ -485,7 +485,7 @@ export default function HomePage() {
               <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
                 <div>
                   <h3 style={{ fontSize: "1.05rem", color: "var(--green-900)", marginBottom: "0.5rem" }}>How can we contact Pestraid for immediate fumigation and extermination services in Kenya?</h3>
-                  <p>Call us at <strong>0710907628</strong> or email <strong>sales@pestraid.co.ke</strong> for help. At <strong>Pestraid</strong>, we offer top-notch services to keep your places pest-free.</p>
+                  <p>Call us at <strong>0710 907 628</strong> or email <strong>sales@pestraid.co.ke</strong> for help. At <strong>Pestraid</strong>, we offer top-notch services to keep your places pest-free.</p>
                 </div>
                 <div>
                   <h3 style={{ fontSize: "1.05rem", color: "var(--green-900)", marginBottom: "0.5rem" }}>Which common pests are most prevalent in Kenyan households and businesses?</h3>

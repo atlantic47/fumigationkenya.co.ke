@@ -49,7 +49,7 @@ export default function CockroachPage() {
             <p>A cockroach infestation can destroy a business&apos;s reputation and result in health inspection failures. We provide discreet, food-safe treatments tailored for commercial kitchens, hotels, and retail stores, complete with necessary compliance documentation.</p>
 
             <p>For additional details on commercial and residential cockroach control, you can also review{" "}
-              <a href="https://pestraid.co.ke/services/cockroaches-control-services-and-pricing-in-kenya/" target="_blank" rel="noopener noreferrer" className="backlink">
+              <a href="https://pestraid.co.ke/services/cockroaches-control-services-and-pricing-in-kenya/">
                 Pestraid Kenya&apos;s cockroach control services
               </a>.
             </p>

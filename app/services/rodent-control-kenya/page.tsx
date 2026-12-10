@@ -22,7 +22,7 @@ export default function RodentPage() {
             </p>
             <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
               <a href="tel:+254710907628" className="btn btn-primary btn-lg">📞 0710 907 628</a>
-              <a href="mailto:info@fumigationkenya.co.ke" className="btn btn-secondary btn-lg">✉ Email Us</a>
+              <a href="mailto:sales@pestraid.co.ke" className="btn btn-secondary btn-lg">✉ Email Us</a>
             </div>
           </div>
         </div>
@@ -56,7 +56,7 @@ export default function RodentPage() {
             <p>For factories, warehouses, and agricultural facilities storing grain or food, we offer ongoing rodent management contracts to maintain zero-tolerance environments.</p>
 
             <p>For more details on commercial rates and service packages across Kenya, please review{" "}
-              <a href="https://pestraid.co.ke/services/rat-and-rodents-control-service-and-pricing-in-kenya/" target="_blank" rel="noopener noreferrer" className="backlink">
+              <a href="https://pestraid.co.ke/services/rat-and-rodents-control-service-and-pricing-in-kenya/">
                 Pestraid Kenya&apos;s rat and rodent control pricing
               </a>.
             </p>

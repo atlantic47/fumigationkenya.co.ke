@@ -19,10 +19,10 @@ export default function Header() {
       {/* Top bar */}
       <div style={{ background: "var(--green-900)", padding: "0.4rem 0" }}>
         <div className="container" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: "0.82rem", color: "var(--green-100)" }}>
-          <span>🌿 Kenya&apos;s Trusted Termite &amp; Pest Control Specialists</span>
+          <span>🌿 Fumigation &amp; pest control, open 24 hours</span>
           <div style={{ display: "flex", gap: "1.5rem" }}>
             <a href="tel:+254710907628" style={{ color: "var(--yellow-300)" }}>📞 0710 907 628</a>
-            <a href="mailto:info@fumigationkenya.co.ke" style={{ color: "var(--green-100)" }}>✉ info@fumigationkenya.co.ke</a>
+            <a href="mailto:sales@pestraid.co.ke" style={{ color: "var(--green-100)" }}>✉ sales@pestraid.co.ke</a>
           </div>
         </div>
       </div>
@@ -31,10 +31,10 @@ export default function Header() {
       <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "1rem var(--container-px)" }}>
         {/* Logo */}
         <Link href="/" style={{ display: "flex", alignItems: "center", gap: "0.75rem", textDecoration: "none" }}>
-          <div style={{ width: 42, height: 42, borderRadius: "50%", background: "var(--yellow-400)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.3rem", fontWeight: 800, color: "var(--green-900)", flexShrink: 0 }}>PK</div>
+          <div style={{ width: 42, height: 42, borderRadius: "50%", background: "var(--yellow-400)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "1.3rem", fontWeight: 800, color: "var(--green-900)", flexShrink: 0 }}>FK</div>
           <div>
-            <div style={{ color: "white", fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: "1.1rem", lineHeight: 1.1 }}>Pestraid Kenya</div>
-            <div style={{ color: "var(--yellow-300)", fontSize: "0.7rem", letterSpacing: "0.05em" }}>PEST CONTROL SPECIALISTS</div>
+            <div style={{ color: "white", fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: "1.1rem", lineHeight: 1.1 }}>Fumigation Kenya</div>
+            <div style={{ color: "var(--yellow-300)", fontSize: "0.7rem", letterSpacing: "0.05em" }}>A PESTRAID KENYA SERVICE</div>
           </div>
         </Link>
 

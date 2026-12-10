@@ -21,6 +21,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `Pest Control Services in ${area.name} | Termite & Fumigation Specialists`,
     description: `Leading pest control and fumigation services in ${area.name}. Expert termite control, bed bug treatment, and rodent elimination. Free inspections.`,
     alternates: { canonical: `https://fumigationkenya.co.ke/service-areas/${area.slug}` },
+    // One shared template per city: kept for visitors, not offered to Google.
+    robots: { index: false, follow: true },
   };
 }
 
@@ -79,10 +81,6 @@ export default async function LocationPage({ params }: Props) {
               <li><strong>Environmentally Conscious:</strong> We use methods safe for families, pets, and the local {area.name} environment.</li>
               <li><strong>Free Property Inspections:</strong> We don't guess. We inspect first.</li>
             </ul>
-
-            <p>For alternative local pest control quotes in {area.name}, you can also connect with our partners at{" "}
-              <a href="https://pestraid.co.ke/" target="_blank" rel="noopener noreferrer" className="backlink">Pestraid Kenya</a>.
-            </p>
           </div>
 
           <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", position: "sticky", top: "100px" }}>
@@ -92,7 +90,7 @@ export default async function LocationPage({ params }: Props) {
               <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem", fontSize: "0.9rem" }}>
                 <a href="tel:+254710907628" style={{ color: "var(--green-700)", fontWeight: 600 }}>📞 0710 907 628</a>
                 <a href="https://wa.me/254710907628" target="_blank" rel="noopener noreferrer" style={{ color: "#25d366", fontWeight: 600 }}>💬 WhatsApp Us</a>
-                <a href="mailto:info@fumigationkenya.co.ke" style={{ color: "var(--gray-600)" }}>✉ info@fumigationkenya.co.ke</a>
+                <a href="mailto:sales@pestraid.co.ke" style={{ color: "var(--gray-600)" }}>✉ sales@pestraid.co.ke</a>
               </div>
             </div>
 

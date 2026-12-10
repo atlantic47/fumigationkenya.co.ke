@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return { title: "Post Not Found" };
   }
   return {
-    title: `${post.title} | Pestraid Kenya`,
+    title: post.title,
     description: post.excerpt,
     alternates: { canonical: `https://fumigationkenya.co.ke/blog/${post.slug}` },
     openGraph: {
@@ -45,15 +45,9 @@ export default async function BlogPostPage({ params }: Props) {
     "@type": "Article",
     headline: post.title,
     description: post.excerpt,
-    author: {
-      "@type": "Organization",
-      name: "Pestraid Kenya",
-      url: "https://fumigationkenya.co.ke"
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "Pestraid Kenya",
-    },
+    author: { "@type": "Organization", "@id": "https://pestraid.co.ke/#business", name: "Pestraid Kenya", url: "https://pestraid.co.ke/" },
+    publisher: { "@type": "Organization", "@id": "https://pestraid.co.ke/#business", name: "Pestraid Kenya", url: "https://pestraid.co.ke/" },
+    mainEntityOfPage: `https://fumigationkenya.co.ke/blog/${post.slug}`,
     datePublished: post.date,
     dateModified: post.date,
   };

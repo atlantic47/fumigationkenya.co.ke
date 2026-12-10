@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Pestraid Kenya - Get a Free Quote",
-  description: "Contact Pestraid Kenya for professional termite and pest control services in Kenya. Call 0710 907 628 for a free property inspection and quote.",
+  title: "Contact Us | Get a Free Quote",
+  description: "Contact Fumigation Kenya, a Pestraid Kenya service, for fumigation and pest control in Kenya. Call 0710 907 628 for a free property inspection and quote.",
   alternates: { canonical: "https://fumigationkenya.co.ke/contact" },
 };
 
@@ -59,7 +59,7 @@ export default function ContactPage() {
                 <div className="icon-circle" style={{ width: 50, height: 50, background: "white", color: "var(--green-700)", fontSize: "1.5rem", boxShadow: "var(--shadow-sm)" }}>📍</div>
                 <div>
                   <div style={{ fontWeight: 700, color: "var(--green-900)", marginBottom: "0.25rem" }}>Head Office</div>
-                  <div style={{ color: "var(--gray-600)" }}>Argwings Kodhek Road, Rose Ave, Nairobi</div>
+                  <div style={{ color: "var(--gray-600)" }}>Argwings Kodhek Road, Rose Avenue, Nairobi</div>
                 </div>
               </div>
 
@@ -74,7 +74,7 @@ export default function ContactPage() {
 
             <div style={{ background: "var(--green-50)", padding: "1.5rem", borderRadius: "var(--radius-lg)", border: "1px solid var(--green-200)" }}>
               <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "var(--green-900)", marginBottom: "0.5rem" }}>Looking for commercial proposals?</h3>
-              <p style={{ fontSize: "0.85rem", color: "var(--gray-600)", marginBottom: "0.75rem" }}>For large scale industrial pest control, agricultural properties, or national retail chains, our partner <a href="https://pestraid.co.ke/contact-us-for-free-fumigation-quotation/" target="_blank" rel="noopener noreferrer" className="backlink">Pestraid Kenya</a> also provides comprehensive corporate quotations.</p>
+              <p style={{ fontSize: "0.85rem", color: "var(--gray-600)", marginBottom: "0.75rem" }}>For large scale industrial pest control, agricultural properties, or national retail chains, Pestraid Kenya provides comprehensive corporate quotations.</p>
               <p style={{ fontSize: "0.85rem", color: "var(--gray-600)" }}>If you also need your facilities equipped with fire safety gear, we work with <a href="https://naibunisystems.co.ke/shop/" className="backlink font-medium underline" target="_blank" rel="dofollow noopener noreferrer">Naibuni Systems shop</a> for total commercial premises protection.</p>
             </div>
           </div>

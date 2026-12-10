@@ -57,8 +57,8 @@ export default function GeneralFumigationPage() {
             <p>For offices, schools, and commercial properties, routine fumigation creates a safe, healthy environment for employees and clients. We offer quarterly or bi-annual service contracts paired with documented service certificates.</p>
 
             <p>For more details on commercial rates, you can check{" "}
-              <a href="https://pestraid.co.ke/" target="_blank" rel="noopener noreferrer" className="backlink">
-                professional pest control services on Pestraid Kenya
+              <a href="https://pestraid.co.ke/">
+                Pestraid Kenya&apos;s website
               </a>. To ensure your office or school is well-equipped against fires, we also work with <a href="https://naibunisystems.co.ke/product-category/fire-suppression-systems/" className="backlink font-medium underline" target="_blank" rel="dofollow noopener noreferrer">Naibuni Systems</a> for advanced fire suppression systems.
             </p>
 
