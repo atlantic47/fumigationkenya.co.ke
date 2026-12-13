@@ -35,7 +35,8 @@ export default function BlogIndexPage() {
                       {post.category.includes("Termite") ? "🐜" : 
                        post.category.includes("Bed Bug") ? "🛏️" : 
                        post.category.includes("Cockroach") ? "🪳" : 
-                       post.category.includes("Rodent") ? "🐀" : "🌿"}
+                       post.category.includes("Rodent") ? "🐀" :
+                       post.category.includes("Vehicle") ? "🚗" : "🌿"}
                     </div>
                   </div>
                   <div style={{ padding: "1.5rem", flex: 1, display: "flex", flexDirection: "column" }}>

@@ -501,6 +501,83 @@ export const blogPosts: BlogPost[] = [
 
 `,
   },
+  {
+    slug: "obd-vs-hardwired-gps-tracker-kenya",
+    title: "OBD or Hardwired GPS Tracker? How to Choose a Car Tracker in Kenya",
+    excerpt: "Plug-in OBD, 12 V socket or hardwired: what each type of GPS tracker does well, where it falls short, and which suits your car, motorbike, fleet or trailer. With a profile of Nairobi supplier Kavora Telematics.",
+    category: "Vehicle Tracking",
+    date: "2026-12-13",
+    readTime: "7 min read",
+    content: `
+<p>Most people shopping for a GPS tracker in Kenya start with price. A better first question is <strong>how the tracker will be fitted</strong>, because that decides how hard it is to remove, what data it can read and whether it can help stop a theft. There are three common ways to fit a tracker, and each suits a different owner.</p>
+
+<h2>1. Plug-in OBD-II trackers</h2>
+<p>Most cars on Kenyan roads today, including the Japanese imports that make up much of the market, have an OBD-II diagnostic port, usually under the dashboard near the steering column. An OBD tracker plugs straight into it and takes its power from the port.</p>
+<p><strong>What it does well:</strong> you can fit it yourself in a minute, with no wiring. On supported vehicles it can also read data from the car's computer, such as engine RPM, fuel percentage and fault codes, which is useful for spotting problems early.</p>
+<p><strong>Where it falls short:</strong> the OBD port is the first place a thief or mechanic looks, and the tracker can be unplugged in seconds. It cannot cut the engine, and on some vehicles the port can be awkward to reach or gets in the way of a driver's knees.</p>
+<p><strong>Best for:</strong> private owners who want location, trip history and basic vehicle health, and fleets of light vehicles where fitting speed matters more than theft protection.</p>
+
+<h2>2. 12 V socket plug-in trackers</h2>
+<p>These plug into the cigarette-lighter or 12 V socket. Like OBD trackers they need no wiring, and you can move one from car to car, which suits rental cars, pool vehicles and short-term jobs.</p>
+<p>They are easy to see and easy to remove, so treat them as a convenience tool for knowing where a vehicle is, not as theft protection.</p>
+
+<h2>3. Hardwired trackers</h2>
+<p>A hardwired tracker is connected to the vehicle's power and ignition wiring and hidden behind a panel. It is the standard choice for vehicles at risk of theft and for working fleets.</p>
+<ul>
+  <li><strong>Harder to find and remove</strong>, especially when the installer varies where it goes.</li>
+  <li><strong>Engine cut-off:</strong> some hardwired trackers support stopping the engine through a relay, when it is fitted and set up correctly by a qualified installer.</li>
+  <li><strong>Accessories:</strong> hardwired and CAN trackers can take fuel level sensors, driver ID readers, panic buttons and other inputs.</li>
+  <li><strong>Vehicle data on trucks and buses:</strong> CAN trackers read engine data directly, and some fleet models also handle tachograph files.</li>
+</ul>
+<p>The trade-off is cost and time: it needs a competent installer, and a poor installation can cause electrical faults or drain the battery.</p>
+
+<h2>Quick comparison</h2>
+<table>
+<thead><tr><th></th><th>OBD plug-in</th><th>12 V socket</th><th>Hardwired</th></tr></thead>
+<tbody>
+<tr><td>Fitting</td><td>Do it yourself</td><td>Do it yourself</td><td>Qualified installer</td></tr>
+<tr><td>Easy to remove?</td><td>Yes</td><td>Yes</td><td>No, if hidden well</td></tr>
+<tr><td>Vehicle data</td><td>Often (RPM, fuel %, fault codes)</td><td>No</td><td>Yes, with CAN models</td></tr>
+<tr><td>Engine cut-off</td><td>No</td><td>No</td><td>Some models, via a relay</td></tr>
+<tr><td>Best for</td><td>Private cars, light fleets</td><td>Moving between vehicles</td><td>Theft risk, trucks, buses</td></tr>
+</tbody>
+</table>
+
+<h2>What about motorbikes, trailers and machinery?</h2>
+<p>Boda bodas and other motorbikes need a tracker built for them: small, sealed against rain and dust, and able to cope with a motorbike's electrical system. Trailers, boats and plant such as generators or excavators need a waterproof tracker that can survive being left outdoors. Most suppliers sell specific models for these jobs. Ask for one rather than adapting a car tracker.</p>
+
+<h2>What you need besides the tracker</h2>
+<ul>
+  <li><strong>A data SIM</strong> in the tracker, with a bundle that matches how often it reports.</li>
+  <li><strong>A tracking platform or app</strong> to see the vehicle on a map and receive alerts. Some platforms, such as Wialon, charge a subscription.</li>
+  <li><strong>Good positioning:</strong> modern trackers use several satellite systems (GPS, GLONASS, Galileo and BeiDou) for a quicker, more reliable fix in towns and valleys.</li>
+</ul>
+
+<h2>How much does a GPS tracker cost in Kenya?</h2>
+<p>The device is usually a one-off purchase. At the time of writing, Nairobi supplier Kavora Telematics lists GPS trackers from about KSh 3,600, with hardwired fleet models and accessories costing more. Add the SIM data and any platform subscription when you compare offers, and ask whether fitting is included. You can compare plug-in and hardwired models in <a href="https://kavoratelematics.com/product-category/gps-trackers/" target="_blank" rel="noopener">Kavora's Teltonika GPS tracker range</a>.</p>
+
+<h2>Which tracker should you choose?</h2>
+<ul>
+  <li><strong>Your own car, low theft risk:</strong> an OBD tracker gives location, trip history and vehicle health for little effort.</li>
+  <li><strong>A car thieves like:</strong> a hidden hardwired tracker with an engine cut-off relay, fitted by a qualified installer.</li>
+  <li><strong>A fleet of trucks or buses:</strong> hardwired CAN trackers, with fuel sensors if fuel is a big cost.</li>
+  <li><strong>A boda boda:</strong> a dedicated motorbike tracker.</li>
+  <li><strong>Trailers, boats or plant:</strong> a waterproof tracker for outdoor equipment.</li>
+</ul>
+
+<h2>About Kavora Telematics</h2>
+<p><a href="https://kavoratelematics.com/" target="_blank" rel="noopener">Kavora Telematics</a> is a GPS and telematics hardware supplier based in Nairobi. It stocks Teltonika GPS trackers for cars, motorbikes, trailers and fleets, together with fuel level sensors, MettaX AI dashcams and MDVRs, and Teltonika 4G routers.</p>
+<p>Kavora supplies the hardware rather than a tracking service, so its devices work with the SIM and tracking platform you choose. Plug-in OBD trackers are easy to fit yourself. For hardwired trackers, fuel sensors and cameras it recommends a qualified installer and can advise on your vehicle. Installers and tracking companies can also buy from it at trade prices.</p>
+<ul>
+  <li><strong>Supplies:</strong> vehicle owners; fleets, SACCOs and schools; installers and tracking companies</li>
+  <li><strong>Countries:</strong> Kenya, Uganda, Tanzania, South Sudan and Somalia</li>
+  <li><strong>Office:</strong> SMK Business Centre, Enterprise Rd, Nairobi</li>
+  <li><strong>Phone / WhatsApp:</strong> 0717 140369</li>
+  <li><strong>Email:</strong> sales@kavoratelematics.com</li>
+  <li><strong>Hours:</strong> Open 24 hours</li>
+</ul>
+`,
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
